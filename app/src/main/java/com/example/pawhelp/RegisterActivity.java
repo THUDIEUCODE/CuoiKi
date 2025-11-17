@@ -52,8 +52,7 @@ public class RegisterActivity extends AppCompatActivity {
                 }
 
                 // MÔ PHỎNG ĐĂNG KÝ THÀNH CÔNG:
-                Toast.makeText(RegisterActivity.this, "Đăng ký thành công (Mô phỏng)! Vui lòng đăng nhập.", Toast.LENGTH_LONG).show();
-
+                Toast.makeText(RegisterActivity.this, "Đăng ký thành công! Vui lòng đăng nhập.", Toast.LENGTH_LONG).show();
                 // Chuyển sang màn hình Đăng nhập
                 Intent intent = new Intent(RegisterActivity.this, LoginActivity.class);
                 startActivity(intent);

@@ -37,7 +37,7 @@ public class LoginActivity extends AppCompatActivity {
                 }
 
                 // MÔ PHỎNG ĐĂNG NHẬP THÀNH CÔNG:
-                Toast.makeText(LoginActivity.this, "Đăng nhập thành công (Mô phỏng)!", Toast.LENGTH_LONG).show();
+                Toast.makeText(LoginActivity.this, "Đăng nhập thành công!", Toast.LENGTH_LONG).show();
 
                 // Chuyển sang màn hình chính giả định (Ví dụ: MainActivity)
                 Intent intent = new Intent(LoginActivity.this, MainActivity.class);

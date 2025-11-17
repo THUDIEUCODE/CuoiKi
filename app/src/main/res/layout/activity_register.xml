@@ -65,7 +65,7 @@
                     android:textColor="@color/text_secondary" />
                 <EditText
                     android:id="@+id/etPhone"
-                    android:layout_width="match_parent"  android:layout_height="wrap_content" android:hint="0912345678"
+                    android:layout_width="match_parent"  android:layout_height="wrap_content" android:hint="Nhập số điện thoại"
                     android:inputType="phone"
                     android:background="@drawable/input_field_background"
                     android:padding="12dp"

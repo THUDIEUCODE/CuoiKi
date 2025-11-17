@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
     android:orientation="vertical"
     android:gravity="center_horizontal"
     android:layout_marginBottom="16dp">
 
+    <!-- Logo PawHelp -->
     <androidx.cardview.widget.CardView
         android:layout_width="80dp"
         android:layout_height="80dp"
@@ -13,14 +15,13 @@
         app:cardElevation="4dp"
         android:backgroundTint="#FFFFFF"
         android:layout_gravity="center_horizontal"
-        android:layout_marginBottom="8dp"
-        xmlns:app="http://schemas.android.com/apk/res-auto">
+        android:layout_marginBottom="8dp">
 
         <ImageView
             android:layout_width="50dp"
             android:layout_height="50dp"
             android:layout_gravity="center"
-            android:src="@drawable/ic_paw_logo"
+            android:src="@drawable/ic_paw_logo_large"
             android:contentDescription="PawHelp Logo" />
 
     </androidx.cardview.widget.CardView>
@@ -41,6 +42,7 @@
         android:textColor="@color/text_secondary"
         android:layout_marginBottom="8dp" />
 
+    <!-- Nút chuyển đổi (Đăng nhập / Đăng ký) -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -48,6 +50,7 @@
         android:weightSum="2"
         android:layout_marginTop="8dp">
 
+        <!-- Tab ĐĂNG NHẬP (Active State) -->
         <Button
             android:id="@+id/tab_login"
             android:layout_width="0dp"
@@ -59,6 +62,7 @@
             android:background="@drawable/tab_active_background"
             android:layout_marginEnd="4dp" />
 
+        <!-- Tab ĐĂNG KÝ (Inactive State) -->
         <Button
             android:id="@+id/tab_register"
             android:layout_width="0dp"
@@ -66,7 +70,7 @@
             android:layout_weight="1"
             android:text="Đăng ký"
             style="@style/Widget.AppCompat.Button.Borderless.Colored"
-            android:textColor="@color/text_primary"
+            android:textColor="#FFFFFF"
             android:background="@drawable/tab_inactive_background"
             android:layout_marginStart="4dp" />
 
